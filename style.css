@@ -1,0 +1,303 @@
+
+/* 1. Basic settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+}
+
+/* 2. Whole webpage */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e879a9;
+    color: #29213d;
+    padding: 20px;
+}
+
+/* 3. Main container */
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* 4. Header */
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+    color: #7654c8;
+}
+
+header p {
+    color: #766d83;
+    font-size: 14px;
+}
+
+/* 5. Total expenses card */
+
+.summary-card {
+    background-color: #7654c8;
+    color: white;
+    padding: 25px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.summary-card p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.summary-card h2 {
+    font-size: 32px;
+}
+
+/* 6. Form card */
+
+.expense-form,
+.expense-list {
+    background-color: white;
+    padding: 22px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.expense-form h2,
+.expense-list h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* 7. Form labels */
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* 8. Input fields */
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd5eb;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: white;
+}
+
+/* 9. Add expense button */
+
+button {
+    width: 100%;
+    padding: 13px;
+    background-color: #7654c8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* 10. Button hover effect */
+
+button:hover {
+    background-color: #5d3da8;
+}
+
+/* 11. Empty expense message */
+
+.empty-message {
+    color: #999;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
+
+/* 12. Mobile adjustments */
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .summary-card h2 {
+        font-size: 28px;
+    }
+
+}
+.expense-item {
+
+    background-color: #f5f1ff;
+
+    padding: 15px;
+
+    margin-bottom: 10px;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    color: #29213d;
+
+}
+
+.delete-btn {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.delete-btn:hover {
+    background-color: #cc0000;
+}
+
+filter-category {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: white;
+}
+
+.expense-item {
+    background-color: #f5f1ff;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 12px;
+    color: #29213d;
+    font-size: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.delete-btn {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.delete-btn:hover {
+    background-color: #cc0000;
+}
+
+@media (max-width: 600px) {
+    .expense-item {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .delete-btn {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+
+    #filter-category {
+        font-size: 14px;
+    }
+}
+
+.expense-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    align-items: center;
+
+    background-color: #f5f1ff;
+    border: 1px solid #e2d9fa;
+    border-radius: 15px;
+
+    padding: 16px;
+    margin-bottom: 12px;
+
+    box-sizing: border-box;
+    width: 100%;
+    color: #29213d;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.expense-name {
+    font-size: 17px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.expense-amount {
+    font-size: 17px;
+    font-weight: bold;
+    color: #6d28d9;
+    text-align: right;
+}
+
+.expense-category {
+    font-size: 13px;
+    color: #6b5b85;
+    background-color: #e8ddff;
+    padding: 5px 10px;
+    border-radius: 20px;
+    justify-self: start;
+}
+
+.delete-btn {
+    background-color: #ffe4e6;
+    color: #b91c1c;
+    border: none;
+    border-radius: 8px;
+
+    padding: 8px 12px;
+    font-size: 13px;
+    font-weight: 600;
+
+    width: auto;
+    margin: 0;
+    cursor: pointer;
+    justify-self: end;
+    box-sizing: border-box;
+}
+
+.delete-btn:hover {
+    background-color: #fecaca;
+}
+
+#expense-category {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
